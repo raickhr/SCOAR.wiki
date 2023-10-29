@@ -1,0 +1,1 @@
+# This page has information about pre-requisites for using SCOAR
