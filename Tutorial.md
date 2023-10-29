@@ -1,0 +1,1 @@
+# This page has basic tutorial for running SCOAR
